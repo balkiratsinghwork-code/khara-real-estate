@@ -1,0 +1,1 @@
+export default function Loading(){return <div className="shell listing-loading" aria-busy="true"><div className="skeleton loading-title"/><div className="property-grid">{[0,1,2].map(i=><div className="skeleton loading-card" key={i}/>)}</div></div>;}

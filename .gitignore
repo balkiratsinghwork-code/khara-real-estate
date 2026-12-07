@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env*
+!.env.example
+work/
+test-results/
+playwright-report/
+*.tsbuildinfo
+supabase/.temp/
+supabase/.branches/
+next-env.d.ts
+attachments/
+
+generated_images/
